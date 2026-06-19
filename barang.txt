@@ -1,0 +1,5 @@
+Kabel USB;25000.0;50
+Mie Instan;3500.0;200
+Pulpen;2000.0;150
+Mouse;75000.0;30
+Buku Tulis;5000.0;100
